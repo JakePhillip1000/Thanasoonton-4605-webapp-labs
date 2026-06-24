@@ -4,7 +4,6 @@ const colors = ["#FF5733", "green", "#3357FF", "orange", "#FF33F3"];
 
 const bgDIV = ["blue", "red", "pink", "gray", "brown"];
 
-
 let clickCount = 0;
 let colorid = 0;
 
