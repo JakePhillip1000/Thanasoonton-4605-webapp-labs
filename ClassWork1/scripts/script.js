@@ -21,8 +21,3 @@ if (divisorOut) {
         }
     });
 }
-
-
-setInterval(function() {
-    
-});
