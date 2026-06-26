@@ -2,84 +2,36 @@
 <html>
     <head>
         <meta charset="utf-8"/>
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+
         <title>Thanasoonton Chewakietyingyong example webpage 2026</title>
+        <link rel = "stylesheet" href = "styles/style.css">
 
-        <style>
-            /*This is the CSS part*/
-            body {
-                background-color: #E5F8FF;
-            }
-
-            .kku1{
-                border-radius: 20px;
-                border: 2px outset red;
-                margin-right: auto;
-                margin-left: auto;
-
-                /* This make the image being hidden*/
-                display: none;
-            }
-
-            .kku2 {
-                display: flex;
-                border-radius: 20px;
-                border: 4px outset #DE3EDE;
-                margin-right: auto;
-                margin-left: auto;
-            }
-
-            .vertical-cont {
-                display: flex;
-                flex-direction: column;
-                gap: 20px;
-            }
-
-            .title-text {
-                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-                background: #D0B5FF;
-                margin: 10px 15px 20px 25px;
-                padding: 10px;
-                text-align: center;
-                font-weight: bold;
-            }
-
-            .img-cont2 {
-                text-align: center;
-                padding: 10px 20px;
-                margin: 20px 20px 20px;
-                background-color: white;
-                box-shadow: 2px 6px 8px 0 rgba(47, 127, 211, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-                margin-bottom: 25px;
-            }
-
-            .outdiv {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .texter {
-                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-                font-weight: bolder;
-            }
-        </style>
-
-        <!--Title of webpage-->
-        <h2 class = "title-text">Khon Kaen University</h2>
     </head>
     <body>
-        <div class = "vertical-cont">
-            <!--I decide to hide the image 1 and display image2-->
-            <img src="images/UniversityKKU.jpeg" class = "kku1" width="25%" height="25%" alt="My test image"/>
-            
-            <!--This image is being displayed-->
-            <div class = "outdiv">
-                <div class = "img-cont2">
-                    <img src = "images/kku2.jpg" class = "kku2" width = "25%" height = "25%">
-                    <p class = "texter">Khon Kaen University ENKKU</p>
+        <header>
+            <h1 class = "title-text">Khon Kaen University (try hover this)</h1>
+            <p>Faculty of Engineering</p>
+        </header>
+
+        <template id = "img-temp">
+            <div class = "vertical-cont">
+                <!--I decide to hide the image 1 and display image2-->
+                <img src="images/UniversityKKU.jpeg" class = "kku1" width="25%" height="25%" alt="My test image"/>
+                
+                <!--This image is being displayed-->
+                <div class = "outdiv">
+                    <div class = "img-cont2">
+                        <img src = "images/kku2.jpg" class = "kku2" width = "25%" height = "25%">
+                        <p class = "texter">Khon Kaen University ENKKU</p>
+                    </div>
                 </div>
             </div>
-        </div>
+        </template>
+        
+        <!--I will clone the image using JS via this-->
+        <div id = "clone-img-card"></div>
+
     </body>
 
     <script src = "scripts/script.js"></script>

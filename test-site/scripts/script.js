@@ -1,22 +1,36 @@
-const title = document.querySelector(".title-text");
-const divisorOut = document.querySelector(".outdiv")
+const title = document.querySelector("header h1");
+const originalText = title.textContent;
 const colors = ["#FF5733", "green", "#3357FF", "orange", "#FF33F3"];
-
 const bgDIV = ["blue", "red", "pink", "gray", "brown"];
 
-let clickCount = 0;
-let colorid = 0;
+const cloneImg = document.getElementById("clone-img-card");
+const temp = document.getElementById("img-temp");
 
-title.addEventListener("click", function(){
-    alert("Welcome to KKU")
+title.addEventListener("mouseenter", function () {
+    //alert("Welcome to KKU");
+    this.textContent = "Welcome to KKU";
+    this.style.color = "#3800F0";
+    setTimeout(() => {
+        this.textContent = originalText;
+        this.style.color = "";
+    }, 500);
 });
 
-if (divisorOut) {
-    divisorOut.addEventListener("click", function(){
+for (let i = 0; i < 5; i++) {
+    const clone = temp.content.cloneNode(true);
+    const outDiv = clone.querySelector(".outdiv");
+    let clickCount = 0;
+    let colorId = 0;
+
+    outDiv.addEventListener("click", function () {
         clickCount += 1;
-        if (clickCount % 2 == 0){
-            colorid = (colorid + 1) % colors.length;
-            this.style.color = colors[colorid];
+        
+        if (clickCount % 2 === 0) {
+            colorId = (colorId + 1) % colors.length;
+            this.style.color = colors[colorId];
         }
+
     });
+
+    cloneImg.appendChild(clone);
 }

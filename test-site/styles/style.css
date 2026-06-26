@@ -1,31 +1,81 @@
-/* p {
-	color: red;
-} */
-/*html {
-  font-size: 10px; /* px means 'pixels': the base font size is now 10 pixels high  */
-  font-family: 'Open Sans', sans-serif; /* this should be the rest of the output you got from Google fonts */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
 }
-h1 {
-  font-size: 60px;
-  text-align: center;
-} */
-html {
-  background-color:#00539F;
-}
+
 body {
-  width: 600px;
-  margin: 0 auto;
-  background-color: #FF9500;
-  padding: 0 20px 20px 20px;
-  border: 5px solid black;
+  font-family: "Poppins", sans-serif;
+  background: #FFF2F7;
 }
-h1 {
-  margin: 0;
-  padding: 20px 0;
-  color: #00539F;
-  text-shadow: 3px 3px 1px black;
+
+header {
+  background-color: #FFD1FD;
+  border: 4px inset #BA66FF;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 50px 20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
 }
-img {
-  display: block;
-  margin: 0 auto;
+
+header h1 {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+header p {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 5px 0px 5px 0px; /*margin attr is consider as (top, right, bottom, left)*/
+}
+
+.kku1{
+  border-radius: 20px;
+  border: 2px outset red;
+  margin-right: auto;
+  margin-left: auto;
+
+  /* This make the image being hidden*/
+  display: none;
+}
+
+.kku2 {
+  display: flex;
+  border-radius: 20px;
+  border: 4px outset #DE3EDE;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.vertical-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title-text {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: center;
+  font-weight: bold;
+}
+
+.img-cont2 {
+  text-align: center;
+  padding: 10px 20px;
+  margin: 20px 20px 20px;
+  background-color: white;
+  box-shadow: 2px 6px 8px 0 rgba(47, 127, 211, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin-bottom: 25px;
+  border: 2px dashed black;
+}
+
+.outdiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.texter {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bolder;
 }
