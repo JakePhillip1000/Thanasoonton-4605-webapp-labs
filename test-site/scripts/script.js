@@ -1,3 +1,5 @@
+console.log("Running this file");
+
 const title = document.querySelector("header h1");
 const originalText = title.textContent;
 const colors = ["#FF5733", "green", "#3357FF", "orange", "#FF33F3"];
@@ -24,7 +26,7 @@ for (let i = 0; i < 5; i++) {
 
     outDiv.addEventListener("click", function () {
         clickCount += 1;
-        
+
         if (clickCount % 2 === 0) {
             colorId = (colorId + 1) % colors.length;
             this.style.color = colors[colorId];

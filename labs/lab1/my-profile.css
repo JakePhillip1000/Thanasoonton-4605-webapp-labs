@@ -1,0 +1,68 @@
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    background-color: #FFF8E0;
+}
+
+.my-name {
+    background-image: repeating-linear-gradient(pink, rgb(255, 151, 255));
+    padding: 20px;
+}
+
+.images-div {
+    background-color: #F7DAF4;
+    border: 2px inset rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    margin: 0px 30px 0px 30px;
+}
+
+.my-image {
+    width: 15%;
+    height: auto;
+    margin: 10px 10px 10px 30px;
+    border: 5px solid #99BEFF;
+    transition: opacity 0.3s ease-in-out;
+    transition: background-color 0.3s ease-in-out
+}
+
+.my-image:hover{
+    opacity: 0.4;
+    background-color: rgba(0, 166, 255, 0.276);
+}
+
+.bio {
+    background-color: rgb(255, 185, 255);
+}
+
+.paragraph-bio {
+    line-height: 1.5;
+    margin-left: 30px;
+}
+
+.hobby-div { /*THe hobby divisor*/
+    padding-top: 20px;
+    background-color: #99BEFF;
+    padding-bottom: 20px;
+}
+
+ul {
+    list-style-type: square;
+}
+
+.Ed-history{ /*Education divisor element*/
+    margin-top: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 229, 178);
+}
+
+thead, th, tr, td {
+    margin: 30px;
+    padding: 5px 20px 0px 0px; /*top left bottom right*/
+    background-color: rgb(255, 196, 196);
+}
