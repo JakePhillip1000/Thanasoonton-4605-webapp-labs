@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="device-width, initial-scale=1.0">
+        
+        <title>Customer Feedback</title>
+    </head>
+    <body>
+        <header>
+            <h1>Customer Feedback Survey</h1>
+            <p><i>Your opinion matters to us! Please share your experience.</i></p>
+        </header>
+
+        <fieldset class="cust-info">
+            <legend>Customer Information</legend>
+            <label for="full-name">Full name *</label><br/>
+            <input type="text" id="name" placeholder="Enter your full name" required><br/><br/>
+            
+            <label for="email">Email Address *</label><br/>
+            <input type="text" id="email" placeholder="your.email@example.com" required><br/><br/>
+            
+            <label for="phone">Phone Number</label><br/>
+            <input type="text" id="phone" placeholder="+1 (555) 123-4567"><br/><br/>
+
+            <label for="customer">Customer ID</label><br/>
+            <input type="text" id="customer" placeholder="Enter your customer ID">
+        </fieldset>
+
+        <fieldset class = "service">
+            <legend>Service Evaluation</legend><br/>
+
+            <label for="text-rate">Overall Service Rating (1-5) *</label><br/>
+            <input type="radio" id="poor-id" name="poor" value="1" required>
+            <label for="poor">1 - Poor</label><br/>
+            
+            <input type="radio" id="fair-id" name="fair" value="2" required>
+            <label for="fair">2 - Fair</label><br/>
+
+            <input type="radio" id="good-id" name="good" value="3" required>
+            <label for="good">3 - Good</label><br/>
+
+            <input type="radio" id="very-good-id" name="very-good" value="4" required>
+            <label for="very-good">4 - Very Good</label><br/>
+
+            <input type="radio" id="excellent-id" name="excellent" value="5" required>
+            <label for="excellent">5 - Excellent</label><br/><br/>
+
+            <label for="service-category">Service Category *</label><br/>
+            <select name="service" id="service-types" required>
+                <option value="" disabled selected hidden>Select service category</option>
+                
+                <option value="tech">Tech Support</option>
+                <option value="sales">Sales</option>
+                <option value="bill">Billing</option>
+                <option value="general">General Inquiry</option>
+            </select><br/><br/>
+
+            <label for="recommend">Would you recommend our service to others? *</label><br/>
+            <input type="radio" id="definitely" name="yes-definitely" value="definitely-yes" required>
+            <label for="yes">Yes, definitely</label><br/>
+            
+            <input type="radio" id="maybe" name="maybe" value="maybe-yes" required>
+            <label for="maybe">Maybe</label><br/>
+
+            <input type="radio" id="no-not" name="no" value="no" required>
+            <label for="no">No, I would not</label><br/>
+        </fieldset>
+
+        <fieldset class="experience">
+            <legend>Experience Details</legend><br/>
+            <label for="date">Visit Date</label><br/>
+            <input type="date" id="visit-date"><br/><br/>
+
+            <label for="about-us">How did you hear about us? (Select all that apply)</label><br/>
+            
+            <input type="checkbox" id="social" value="social">
+            <label for="social">Social Media</label><br/>
+    
+            <input type="checkbox" id="friend-fam" value="friend-fam">
+            <label for="friend">Friend/Family Recommendation</label><br/>
+            
+            <input type="checkbox" id="ads" value="ads">
+            <label for="ads">Advertisement</label><br/>
+
+            <input type="checkbox" id="search" value="search">
+            <label for="search">Search Engine</label><br/>
+    
+            <input type="checkbox" id="others" value="others">
+            <label for="others">Other</label><br/><br/>
+
+            <label for="additional">Additional Comments *</label><br/>
+            <textarea id="comments" rows="4" cols="50" placeholder="Please share your detailed feedback here..."></textarea>
+        </fieldset>
+
+        <fieldset class="contact-pref">
+            <legend>Contact Preferences</legend><br/>
+            <label for="contact-prefer">Preferred Contact Method</label><br/>
+            
+            <input type="radio" id="email-cont" name="email-cont" value="email-contact">
+            <label for="Email">Email</label><br/>
+
+            <input type="radio" id="phone" name="phone" value="phone">
+            <label for="phone">Phone</label><br/>
+
+            <input type="radio" id="sms" name="sms" value="sms">
+            <label for="sms">SMS</label><br/>
+
+            <input type="radio" id="postal" name="postal" value="postal">
+            <label for="postal">Postal Mail</label><br/>
+
+            <input type="radio" id="no-contact" name="no-contact" value="no-contact">
+            <label for="noCont">Do not contact me</label><br/><br/>
+            
+            <label for ="time-contact">Best Time to Contact</label><br/>
+            <select name="contact-timing" id="time-cont">
+                <option value="" disabled selected hidden>Select preferred time</option>
+                <option value="morning">Morning</opinion>
+                <option value="afternoon">Afternoon</opinion>
+                <option value="evening">Evening</opinion>
+            </select>  
+        </fieldset>
+
+        <br/>
+        <input type="checkbox" id="form-confirmation" value="confirm" required>
+        <label for="confirmationForm">I confirm that all information provided is accurate *</label><br/><br/>
+        
+        <input type="submit" value="Submit Feedback">
+        <input type="button" value="Clear all fields">
+
+    </body>
+</html>
