@@ -1,0 +1,60 @@
+* {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0px;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+    background-image: url(../styles/skyTexture.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center, center;
+}
+
+.centeringDIV {
+    align-items: center;
+}
+
+.main-section{
+    margin-top: 3rem;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: rgb(254, 219, 252);
+}
+
+h1.nameHeading { /* For this one, I try new method to use element.classname*/
+    background-color: yellow;
+    border-radius: 10px; 
+    padding: 10px 10px 2px;
+    color: #861FA6
+}
+
+.studentID {
+    border: 5px solid red;
+    padding: 10px; 
+    border-radius: 10px;
+} 
+
+.web-app, .web-app2, .web-app3 {
+    font-weight: bold;
+    color: #D63AC4;
+}
+
+#hobbies-list {
+    list-style-type: lower-roman;
+    color: rgb(66, 83, 194);
+    font-weight: bold;
+}
+
+#skills-list {
+    list-style-type: circle;
+    color: rgb(66, 83, 194);
+    font-weight: bold;
+}
