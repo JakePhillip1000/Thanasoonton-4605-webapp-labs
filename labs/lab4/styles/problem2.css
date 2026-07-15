@@ -1,0 +1,41 @@
+/*
+    This rule win because the body comes after the external css being defined using link rel and href.
+    The external css link is being defined after the internal stye block. This cause overriding of the eariler one 
+    (external css overriding the <style>)
+*/
+
+/*
+    card-basic total width
+    total width = 250 + 15 + 15 + 3 + 3 = 286px (exclude margin)
+*/
+
+body {
+    background: lightyellow;
+}
+
+.card {
+    width: 250px;
+    border: 3px solid darkslategray;
+    padding: 15px;
+    margin: 20px;
+}
+
+#card-featured {
+    border-style: dashed;
+    border-color: crimson;
+    background-color: mistyrose;
+}
+
+#card-compact {
+    padding: 5px 25px;
+}
+
+.card h3 {
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 1em;
+    font-style: italic;
+}
