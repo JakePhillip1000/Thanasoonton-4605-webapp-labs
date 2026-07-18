@@ -1,0 +1,64 @@
+#navbar {
+    display: flex;
+    list-style-type: none;
+    background: #333;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+}
+
+#navbar .brand {
+    flex-grow: 1;
+}
+
+#navbar li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px;
+    background-color: #333;
+}
+
+#navbar a:hover { /*For this should be written before to prevent override (LVHA order)*/
+    background: green;
+}
+
+#navbar a:active {
+    background: purple;
+}
+
+#courses {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px
+}
+
+th {
+    background: #4CAF50;
+    color: white;
+    text-align: left;
+    align-items: left;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+tr:hover {
+    background: #ddd;
+}
+
+p#note {
+    display: none;
+}
+
+
+/*
+display: none will remove that element from the HTML page, gone from the layout but for 
+visibility: hidden, the element is invisible, but it still occupy the original space inside the 
+HTML page while display: none hide it and remove from the space
+*/
