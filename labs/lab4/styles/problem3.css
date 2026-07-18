@@ -23,7 +23,7 @@
     background: green;
 }
 
-#navbar a:active {
+#navbar a:active { /*This define second... LVHA order*/
     background: purple;
 }
 
