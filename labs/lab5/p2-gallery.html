@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- TODO 1: add the viewport meta tag here -->
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="styles/p2-gallery.css"/>
+  </head>
+  <body>
+    <h1>Photo Gallery</h1>
+
+    <!-- Hero image: replace the src with your own file in images/ -->
+    <img class="hero" src="images/cat1.jpg" alt="Hero image" />
+
+    <div class="gallery">
+      <figure class="tile">
+        <img src="images/dog1.jpg" alt="Mixed Shiba Inu dog" />
+        <figcaption>Mixed Shia Inu Dog at ENKKU</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="images/dog2.jpg" alt="Mixed Czechslovakian wolfdog" />
+        <figcaption>Mixed Czechslovakian Wolfdog at ENKKU</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="images/monkey1.jpg" alt="Monkey" />
+        <figcaption>Monkey</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="images/redPanda1.jpg" alt="Red panda in the zoo" />
+        <figcaption>Red Panda</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="images/squirrel1.jpg" alt="Squirrel near the wood" />
+        <figcaption>Squirrel</figcaption>
+      </figure>
+      <!-- TODO 2: this tile is deliberately a tall portrait photo.
+           Under object-fit: cover it will crop badly.
+           Fix the framing with object-position in your CSS. -->
+      <figure class="tile tile-portrait">
+        <img src="images/shibaDog2.jpg" alt="Shiba Inu dog at the beach" />
+        <figcaption>Shiba Inu dog</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>
