@@ -1,0 +1,81 @@
+/* Strategy: mobile-first */
+
+nav {
+    display: flex;
+    flex-direction: column;
+    position: sticky; 
+    top: 0;
+    background: #404040;
+    color: white;
+    gap: 2px;
+}
+
+nav a:link, nav a:visited {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+    background-color: #2B2B2B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:active {
+    background-color: black;
+    color: lightblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tagline {
+    display: none;
+    text-align: left;
+
+}
+
+section {
+    min-height: 100vh;
+    scroll-margin-top: 250px;
+}
+
+
+@media screen and (min-width: 481px) {
+    .tagline {
+        display: block;
+        text-align: left;
+    }
+
+    nav a {
+        flex: 1;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+}
+
+@media screen and (min-width: 769px) {
+    nav {
+        flex: 1;
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+
+    nav a {
+        flex: 1;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .tagline {
+        display: block;
+        text-align: left;
+    }
+
+    section {
+        scroll-margin-top: 60px;
+    }
+}
