@@ -10,15 +10,12 @@ class BankAccount{
     }
     
     withdraw(amount){
-        /*
-            if (amount > this.balance){
-                return null;
-            }
-            this.balance -= amount;
-            return this.balance;
-        */
+        if (amount > this.balance){
+            return null;
+        }
 
-        return amount > this.balance ? null : (this.balance -= amount);
+        this.balance -= amount;
+        return this.balance;
     }
 
     summary(){

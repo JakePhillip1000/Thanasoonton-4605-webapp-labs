@@ -1,6 +1,5 @@
 // 3.1
-const greet = (name) => {
-    name = name || "Guest";
+const greet = (name="Guest") => {
     let msg =  `Hi ${name} welcome back`;
     return msg;
 }
