@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+    text-align: center
+}
+
+section img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.enjoy-learning {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    padding: 1rem;
+    margin: 1rem 0 0;
+}
+
+@media screen and (max-width: 480px) {
+    section {
+        padding: 0.75rem;
+    }
+
+    .enjoy-learning {
+        padding: 0.75rem;
+    }
+}
