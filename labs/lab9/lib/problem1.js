@@ -39,12 +39,11 @@ const GithubUser = async (username) => {
         let userImage = document.createElement("img");
         userImage.src = user.avatar_url;
         userImage.style.display = "block";
-        userImage.classList.add("avatar-img")
-
 
         document.body.appendChild(titleName);
         titleName.appendChild(link);
         document.body.appendChild(userImage);
+        userImage.classList.add("avatar-img");
 
     })
 
