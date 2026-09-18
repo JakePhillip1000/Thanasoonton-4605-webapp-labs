@@ -34,7 +34,7 @@ const ReadStudentInfo = async (filePath) => {
         }
         else {
             const errData = await response.json();
-            alert(`ERROR: ${error.status}`);
+            alert(`ERROR: ${errData.status}`);
             console.log(`ERROR: ${errData.message} --> ${response.status}`);
         }
     }
