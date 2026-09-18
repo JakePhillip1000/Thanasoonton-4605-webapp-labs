@@ -5,5 +5,24 @@
     "production": "^0.0.2",
     "progress": "^2.0.3",
     "readline": "^1.3.0"
-  }
+  },
+  "name": "interactive_web_prog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JakePhillip1000/Interactive_Web_Prog.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JakePhillip1000/Interactive_Web_Prog/issues"
+  },
+  "homepage": "https://github.com/JakePhillip1000/Interactive_Web_Prog#readme"
 }
