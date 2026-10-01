@@ -16,36 +16,38 @@ async function GithubProfile(username){
 }
 
 {/* This one is the react component */}
-function DisplayUserInfo({username}){
+function GitHubAvatar({avatar}){
+  return <img className="github-avatar" src={avatar} alt="my github avatar"/>
+}
+
+{/* This one is the react component */}
+function GitHubRepoURL({githubUrlRepo}) {
+  return <a className="github-link" href={githubUrlRepo} target="_blank" rel="noopener noreferrer">My Github repository</a>
+}
+
+{/* This one also the react components */}
+export default function GitHubInfo() {
+  const username = "JakePhillip1000";
   const [userData, setUserData] = useState(null);
-  
+
   useEffect(() => {
     const GetUser = async() => {
       const githubData = await GithubProfile(username);
+      console.log(githubData);
       setUserData(githubData);
     }
-
     GetUser();
   }, [username]);
 
-  if (!userData) {
-    return <h1>Loading {username} data</h1>
+  if (userData === null) {
+    return <h1>Loading {username} Github information</h1>
   }
 
   return (
-    <div className="my-github">
-      <h1>My Github Information</h1>
-      <img src={userData.avatar_url} />
-      <a href={userData.html_url} target="_blank" alt="my github image">My Github repository</a>
+    <div className="my-github-info">
+      <h1 className="github-title">My Github Information</h1>
+      <GitHubAvatar avatar = {userData.avatar_url}/>
+      <GitHubRepoURL githubUrlRepo={userData.html_url} />
     </div>
   );
 }
-
-export default function App() {
-  return (
-    <div className="github-profile"> 
-      <DisplayUserInfo username={"JakePhillip1000"} />
-    </div>
-  )
-}
-
