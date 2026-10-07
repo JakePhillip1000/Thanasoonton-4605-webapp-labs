@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Tanom Coconut</title>
+    <base target="_top">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f5f3df;
+            color: #31523b;
+            font-family: 'Trebuchet MS', Verdana, Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        img {
+            display: block;
+            border: 0;
+            -ms-interpolation-mode: bicubic;
+        }
+
+        .preview {
+            display: none;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            font-size: 1px;
+        }
+
+        .background {
+            width: 100%;
+            background-color: #f5f3df;
+        }
+
+        .outer {
+            padding: 28px 12px;
+        }
+
+        /* Main email frame */
+        .container {
+            width: 100%;
+            max-width: 640px;
+            border: 2px solid #477653;
+            background-color: #dce8bd;
+        }
+
+        .inset {
+            padding: 20px;
+        }
+
+        /* Retro window */
+        .window {
+            width: 100%;
+            border: 2px solid #477653;
+            background-color: #fffef3;
+        }
+
+        .window-header {
+            padding: 9px 14px;
+            background-color: #71975f;
+            border-bottom: 2px solid #477653;
+        }
+
+        .window-title {
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .window-controls {
+            color: #eef5d8;
+            font-family: monospace;
+            font-size: 17px;
+        }
+
+        /* Hero */
+        .welcome-content {
+            padding: 25px 28px 24px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            margin: 0 0 15px;
+            color: #6b8745;
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .main-title {
+            margin: 0;
+            padding: 17px 12px;
+            background-color: #d7e7a5;
+            color: #31523b;
+            font-size: 30px;
+            line-height: 38px;
+            border: 2px dashed #71975f;
+        }
+
+        .welcome-title {
+            margin: 23px 0 12px;
+            font-size: 21px;
+            color: #4d754d;
+        }
+
+        .welcome-text {
+            margin: 0;
+            font-size: 15px;
+            line-height: 26px;
+            color: #365a42;
+        }
+
+        .welcome-note {
+            margin: 14px 0 0;
+            font-size: 13px;
+            color: #6b7f4c;
+        }
+
+        .spacer {
+            height: 18px;
+            line-height: 18px;
+        }
+
+        /* Product section */
+        .moment-content {
+            padding: 20px 24px;
+        }
+
+        .moment-image-cell {
+            width: 330px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .moment-image {
+            width: 300px;
+            height: auto;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .copy {
+            padding: 0 0 0 12px;
+            vertical-align: middle;
+        }
+
+        .section-label {
+            margin: 0 0 10px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #789052;
+        }
+
+        .moment-title {
+            margin: 0 0 12px;
+            font-size: 23px;
+            line-height: 29px;
+            color: #3e6848;
+        }
+
+        .moment-text {
+            margin: 0;
+            font-size: 14px;
+            line-height: 24px;
+            color: #3c5943;
+        }
+
+        /* Highlight box */
+        .highlight {
+            margin-top: 18px;
+            padding: 15px;
+            background-color: #edf3d7;
+            border: 2px solid #a8bb7b;
+            text-align: center;
+        }
+
+        .highlight-title {
+            margin: 0 0 6px;
+            color: #527449;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .highlight-text {
+            margin: 0;
+            color: #52664e;
+            font-size: 12px;
+            line-height: 19px;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 17px 20px;
+            text-align: center;
+            color: #668052;
+            font-size: 11px;
+            line-height: 18px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #477653;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            border: 2px solid #31523b;
+        }
+
+        .btn-link:hover {
+            background-color: #31523b;
+            color: #dce8bd;
+        }
+        @media only screen and (max-width: 600px) {
+            .outer {
+                padding: 12px 6px;
+            }
+
+            .inset {
+                padding: 12px;
+            }
+
+            .moment-content {
+                padding: 18px;
+            }
+
+            .moment-image-cell, .copy {
+                display: block;
+                width: 100%;
+                padding: 0;
+            }
+
+            .moment-image {
+                margin: 0 auto 20px;
+            }
+
+            .main-title {
+                font-size: 25px;
+                line-height: 32px;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="preview">
+        Discover Tanom Coconut — a fresh taste of Thai aromatic coconut.
+    </div>
+
+    <table role="presentation" width="100%" class="background">
+        <tr>
+            <td class="outer" align="center">
+                <table role="presentation" width="640" class="container">
+                    <tr>
+                        <td class="inset">
+
+                            <table role="presentation" width="100%" class="window">
+
+                                <tr>
+                                    <td class="window-header">
+
+                                        <table role="presentation" width="100%">
+                                            <tr>
+                                                <td class="window-title">Tanom Coconut.exe</td>
+
+                                                <td align="right"
+                                                    aria-hidden="true"
+                                                    class="window-controls">
+                                                    − □ ×
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="welcome-content">
+
+                                        <p class="eyebrow">
+                                            THAILAND AROMATIC COCONUT JELLY DRINKS
+                                        </p>
+
+                                        <h1 class="main-title">
+                                            TANOM COCONUT
+                                        </h1>
+
+                                        <h2 class="welcome-title">
+                                            Pure, Professional, Refreshment
+                                        </h2>
+
+                                        <p class="welcome-note">
+                                            Greeting, <?=name ?> hope you enjoy Tanom Coconut
+                                        </p>
+
+                                        <a href="https://cocodamnoen.co/tanom-coconut-jelly-by-coco-damnoen/" class="btn-link">To Tanom Coconut website</a>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+
+                            <div class="spacer">&nbsp;</div>
+
+                            <table role="presentation" width="100%" class="window">
+
+                                <tr>
+                                    <td class="window-header">
+
+                                        <table role="presentation" width="100%">
+                                            <tr>
+                                                <td class="window-title">
+                                                    About Tanom Coconut
+                                                </td>
+
+                                                <td align="right"
+                                                    aria-hidden="true"
+                                                    class="window-controls">
+                                                    − □ ×
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="moment-content">
+
+                                        <table role="presentation" width="100%">
+                                            <tr>
+
+                                                <td class="stack moment-image-cell">
+
+                                                    <img src="cid:castleImage" width="300" height="300" class="moment-image" alt="Tanom Coconut">
+
+                                                </td>
+
+                                                <td class="stack copy">
+
+                                                    <p class="section-label">
+                                                        01 / TANOM COCONUT
+                                                    </p>
+
+                                                    <h2 class="moment-title">
+                                                        The Taste of Tanom Coconut
+                                                    </h2>
+
+                                                    <p class="moment-text">
+                                                        With Thai aromatic coconut taste combine together with sweetness and refreshment
+                                                        without adding sugar.
+                                                    </p>
+
+                                                    <div class="highlight">
+                                                        <p class="highlight-title">Thai Aromatic Coconut</p>
+
+                                                        <p class="highlight-text">
+                                                            From Thailand aromatic coconut farm at Damnoen Saduak, Rachaburi
+                                                            with refreshment and natural taste
+                                                        </p>
+
+                                                    </div>
+
+                                                </td>
+
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
