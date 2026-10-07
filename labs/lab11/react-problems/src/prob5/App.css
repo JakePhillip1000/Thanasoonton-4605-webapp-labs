@@ -1,0 +1,10 @@
+.title-heading {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+li {padding: 5px;}
+a {padding: 10px;}
