@@ -11,7 +11,7 @@ export default function App() {
   return (
     <div className="App">
       <h1>{userInfo.alt}</h1>
-      <GitHubAvatar imageUrl={userInfo.imgURL} alt={userInfo.alt} size={200}/>
+      <GitHubAvatar imageURL={userInfo.imgURL} alt={userInfo.alt} size={200}/>
       <GitHubRepoURL url={userInfo.url} />
 
     </div>
