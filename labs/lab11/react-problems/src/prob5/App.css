@@ -7,4 +7,5 @@
 }
 
 li {padding: 5px;}
-a {padding: 10px;}
+a {padding: 10px; font-size: 20px;}
+.followers-num {font-size: 16px;}

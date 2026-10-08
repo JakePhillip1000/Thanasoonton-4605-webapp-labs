@@ -9,8 +9,9 @@ function GithubUser({ userInfo }) {
             <div className="github-user">
                 <GitHubAvatar imageURL={userInfo.imgURL} alt={userInfo.alt} size={100} />
                 <a href={userInfo.url} target="_blank" rel="noopener noreferrer">
-                    {userInfo.alt} {userInfo.followers > 10000 ? `(${userInfo.followers} followers)` : null}
+                    {userInfo.alt} 
                 </a>
+                <span className="followers-num">{userInfo.followers > 10000 ? `(${userInfo.followers} followers)` : null}</span>
             </div>
         </li>
     );
